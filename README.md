@@ -12,7 +12,7 @@ This is a full-stack application for managing clients and tracking invoice recov
 
 - `/frontend`: React application
 - `/backend`: FastAPI application
-- `/db`: Database schema (managed by SQLAlchemy)
+- `/db`: Database schema (SQL script and SQLAlchemy models)
 - `/screenshots`: Application screenshots
 
 ## Setup Instructions
@@ -20,8 +20,16 @@ This is a full-stack application for managing clients and tracking invoice recov
 ### Prerequisites
 - Node.js (v16+)
 - Python (v3.8+)
+- Docker (optional, for PostgreSQL)
 
-### 1. Backend Setup
+### 1. Environment Configuration
+
+1. Copy `.env.example` to `.env` (optional, defaults provided in code):
+   ```bash
+   cp .env.example .env
+   ```
+
+### 2. Backend Setup
 
 1. Navigate to the `backend` directory:
    ```bash

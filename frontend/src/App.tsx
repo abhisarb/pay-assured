@@ -5,11 +5,13 @@ import Dashboard from './pages/Dashboard';
 import CreateClient from './pages/CreateClient';
 import CreateCase from './pages/CreateCase';
 import CaseDetails from './pages/CaseDetails';
+import LandingPage from './pages/LandingPage';
 
 function App() {
     return (
         <Router>
             <Routes>
+                <Route path="/landing" element={<LandingPage />} />
                 <Route path="/" element={<Layout />}>
                     <Route index element={<Dashboard />} />
                     <Route path="create-client" element={<CreateClient />} />
